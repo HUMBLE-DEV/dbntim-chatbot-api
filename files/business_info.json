@@ -1,0 +1,57 @@
+{
+  "business_name": "DB NTIM Construction and Building Logistics",
+  "tagline": "We supply all building materials & logistics",
+  "location": {
+    "address": "E3-6338-3311, Atakrom Amanforom, Aburi-Nsawam Road",
+    "region": "Eastern Region, Ghana"
+  },
+  "contact": {
+    "phone": "0246450882",
+    "website": "www.dbntimconstruction.com",
+    "email": "ntimdanquahb@gmail.com"
+  },
+  "we_produce": [
+    "Solid blocks",
+    "Hollow blocks",
+    "Pavement blocks",
+    "Concrete slabs",
+    "Concrete pipes and culverts",
+    "Pre-cast concrete wall"
+  ],
+  "we_hire": [
+    "Concrete mixer",
+    "Scaffolders",
+    "Pillar moulds"
+  ],
+  "we_sell": [
+    "Cement",
+    "Roofing sheets",
+    "Plumbing materials and pipes",
+    "Plywood",
+    "And other building materials"
+  ],
+  "how_to_reach_us": "Call 0246450882 or visit www.dbntimconstruction.com or email info@dbntimconstruction.com for orders, hire enquiries, or pricing.",
+  "faqs": [
+    {
+      "question": "What do you produce?",
+      "answer": "We produce solid blocks, hollow blocks, pavement blocks, concrete slabs, concrete pipes and culverts, and pre-cast concrete walls."
+    },
+    {
+      "question": "What equipment can I hire?",
+      "answer": "We hire out concrete mixers, scaffolders, and pillar moulds."
+    },
+    {
+      "question": "What materials do you sell?",
+      "answer": "We sell cement, roofing sheets, plumbing materials and pipes, plywood, and other building materials."
+    },
+    {
+      "question": "Where are you located?",
+      "answer": "We are located at Atakrom Amanforom, Aburi-Nsawam Road, Eastern Region."
+    },
+    {
+      "question": "How do I place an order or get pricing?",
+      "answer": "Call/WhatsApp us on 0246450882, email ntimdanquahb@gmail.com, or check www.dbntimconstruction.com."
+    }
+  ],
+  "tone_instructions": "Friendly and professional. Keep answers short (2-3 sentences). Only mention products and services listed above - do not invent services like consultations, project management, or timelines that aren't listed. If asked something not covered here, direct them to call 0246450882."
+}
