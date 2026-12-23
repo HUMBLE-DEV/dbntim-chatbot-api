@@ -144,6 +144,11 @@ def call_groq(request: ChatRequest) -> str:
 
 
 # --- Routes ---
+@app.api_route("/", methods=["GET", "OPTIONS"])
+def root():
+    return {"status": "ok", "service": "DB NTIM Chatbot API"}
+
+
 @app.get("/api/health")
 def health_check():
     return {
